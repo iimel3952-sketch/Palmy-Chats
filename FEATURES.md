@@ -3,29 +3,31 @@
 **Palmy — all your chats in one app.**
 **Owner:** Palmy Flask LLC · **Status:** test build (in-memory only)
 
-This page separates what works in the current test build from what is planned, so nothing here overpromises.
+This page separates what works in the current test build from what is planned, so nothing here overpromises. The app has four tabs: Inbox, Accounts, Search, and Views.
 
 ## In the current test build
 
-### One inbox for every app
-- A single inbox that lists chats from WhatsApp, Instagram, Messenger, Discord, Telegram, and iMessage side by side, each with its app badge, last message, time, and unread count.
-- Sample chats are included so the inbox can be tried right away.
+### One inbox for every app (Inbox tab)
+- A single inbox that lists people across WhatsApp, Instagram, Messenger, Discord, Telegram, and iMessage, with each person's apps, labels, and last message.
+- Add a person by name and pick which apps you talk to them on. The inbox starts empty — there are no sample chats.
+- Pin people so they stay easy to find.
 
 ### Same person, many apps, one chat
-- Opening a person combines their threads from different apps into one conversation.
-- An app switcher inside the chat shows which app each message came from and lets you pick which app you are writing in.
+- Opening a person combines their messages from different apps into one conversation, in time order.
+- An app switcher inside the chat lets you pick which app you are writing in; each message is tagged with its app.
 - A composer with a Send button; sent messages appear in the thread immediately, in memory.
 
-### Search every chat
-- One search box filters the inbox by person or message text across all apps at once.
+### Search every chat (Search tab)
+- One search box searches names and messages across all apps at once.
 
-### Custom views and labels
-- Views: All chats, Unread, People, Groups, plus custom views you name yourself (for example, Work or Family).
-- Labels you can apply to chats, with your own label names.
+### Custom views and labels (Views tab)
+- Built-in views: All chats and Pinned.
+- Create your own views with a name and a filter (a label or an app name), for example a Work view.
+- Add your own labels to a person (for example, family or work).
 
-### Honest Connect grid
+### Honest Connect grid (Accounts tab)
 - A "Connect Chat Accounts" grid for WhatsApp, Instagram, Messenger, Discord, Telegram, and iMessage.
-- Tapping a platform explains the real connection route and its limits — there are no fake logins. See [ACCOUNTS.md](ACCOUNTS.md) for the account-by-account list.
+- Tapping a platform explains the real connection route and its limits, and lets you track your setup with a checklist — there are no fake logins. See [ACCOUNTS.md](ACCOUNTS.md) for the account-by-account list.
 
 ### Privacy by design (test build)
 - Everything is held in memory on the device. Nothing is sent to any platform, nothing is stored after the app closes or reloads, and there is no Palmy account, server sync, advertising, or tracking in this build. See [PRIVACY.md](PRIVACY.md).
