@@ -12,9 +12,9 @@ Palmy is currently a test build. It keeps everything in memory on your device wh
 
 While the app is running, it holds the following in memory only:
 
-- The sample chats shown in the inbox and the messages you type into the composer. These are never delivered to anyone.
-- Your search text, view and label choices, and the app you pick in the app switcher.
-- The platform you tap in the Connect grid. Tapping a platform does not sign you in and does not connect an account.
+- The people you add, the apps you assign to them, their labels and pinned status, and the messages you type into the composer. These messages are never delivered to anyone.
+- Your search text, custom views, and the app you pick in the app switcher.
+- The platform you tap in the Connect grid and your setup-checklist choices. Tapping a platform does not sign you in and does not connect an account.
 
 The current test build has:
 
@@ -27,7 +27,7 @@ When you close or reload the app, in-memory data is gone.
 
 ## Third-party platforms
 
-WhatsApp, Instagram, Messenger, Discord, Telegram, and iMessage are services run by other companies. Anything you do in those apps, or on their websites, is covered by their own privacy policies, not this one. Palmy is not affiliated with or endorsed by those companies.
+WhatsApp, Instagram, Messenger, Discord, Telegram, and iMessage are services run by other companies. Anything you do in those apps, or on their websites, is covered by their own privacy policies, not this one. Palmy is not affiliated with or endorsed by those companies. See [ACCOUNTS.md](ACCOUNTS.md) for what can and cannot connect on each platform.
 
 ## If Palmy adds real connections later
 
