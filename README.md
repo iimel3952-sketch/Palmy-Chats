@@ -1,5 +1,7 @@
 ![Palmy Chats](docs/palmy-chats.png)
 
+![Palmy Chats](docs/palmy-chats.gif)
+
 # Palmy All Chats (Expo Go test)
 
 
